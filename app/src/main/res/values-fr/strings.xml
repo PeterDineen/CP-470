@@ -2,5 +2,11 @@
 <resources>
     <string name="app_name">AndroidAssignments</string>
     <string name="hello_message">Bonjour!</string>
-    <string name="ButtonText">I\'m a button</string>
+    <string name="ButtonText">Je suis un bouton</string>
+    <string name="Login">Login</string>
+    <string name="login_info">nom de connexion</string>
+    <string name="Password">Mot de passe</string>
+    <string name="Switch">Qu\'est-ce que ça fait?</string>
+    <string name="CheckBox">case à cocher</string>
+    <string name="RadioButton">Buttonradio</string>
 </resources>
