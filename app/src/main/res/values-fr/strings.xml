@@ -9,4 +9,12 @@
     <string name="Switch">Qu\'est-ce que ça fait?</string>
     <string name="CheckBox">case à cocher</string>
     <string name="RadioButton">Buttonradio</string>
+    <string name="email_required">L\'e-mail est requis</string>
+    <string name="login_success">La connexion a réussi</string>
+    <string name="dialog">AActivité terminée</string>
+    <string name="message">Voulez-vous terminer cette activité ?</string>
+    <string name="on_switch">L\'interrupteur est allumé</string>
+    <string name="off_switch">L\'interrupteur est éteint</string>
+    <string name="OK_message">Ok</string>
+    <string name="Cancel_message">Annuler</string>
 </resources>

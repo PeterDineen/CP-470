@@ -2,6 +2,7 @@ package com.example.androidassignments;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 
@@ -39,6 +40,44 @@ public class MainActivity extends AppCompatActivity {
                 Intent  intent = new Intent(MainActivity.this, ListItemsActivity.class);
                 startActivity(intent);
             }
+
         });
+    }
+    @Override
+    protected void onStart(){
+        MainActivity.super.onStart();
+        Log.i("MainActivity", "onStart() called");
+    }
+    @Override
+    protected void onResume(){
+        MainActivity.super.onResume();
+        Log.i("MainActivity", "onResume() called");
+    }
+    @Override
+    protected void onPause(){
+        MainActivity.super.onPause();
+        Log.i("MainActivity","onPause() called");
+    }
+    @Override
+    protected void onStop() {
+        MainActivity.super.onStop();
+        Log.i("MainActivity","onStop() called");
+
+    }
+    @Override
+    protected void onDestroy(){
+        MainActivity.super.onDestroy();
+        Log.i("MainActivity","onDestroy() called");
+
+    }
+    @Override
+    protected void onSaveInstanceState(Bundle outState){
+        MainActivity.super.onSaveInstanceState(outState);
+        Log.i("MainActivity","onSaveInstanceState() called");
+    }
+    @Override
+    protected void onRestoreInstanceState(Bundle saveInstanceState){
+        MainActivity.super.onRestoreInstanceState(saveInstanceState);
+        Log.i("MainActivity","onRestoreInstanceState() called");
     }
 }

@@ -8,4 +8,12 @@
     <string name="Switch">What does this do?</string>
     <string name="CheckBox">CheckBox</string>
     <string name="RadioButton">RadioButton</string>
+    <string name="email_required">Email is required</string>
+    <string name="login_success">Login was successful</string>
+    <string name="dialog">Activity Finished</string>
+    <string name="message">Do you want to finish this activity?</string>
+    <string name="on_switch">Switch is On</string>
+    <string name="off_switch">Switch is Off</string>
+    <string name="OK_message">Ok</string>
+    <string name="Cancel_message">Cancel</string>
 </resources>
