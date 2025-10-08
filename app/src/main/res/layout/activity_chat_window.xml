@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ChatWindow">
+
+    <!-- IMPORTANT: Define Send Button FIRST so ListView can reference it with layout_above -->
+    <Button
+        android:id="@+id/sendButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:text="@string/sendButton"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        tools:ignore="RtlHardcoded" />
+
+    <!-- EditText - bottom left, to the left of Send button -->
+    <EditText
+        android:id="@+id/messageEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentBottom="true"
+        android:layout_toLeftOf="@id/sendButton"
+        android:inputType="textMultiLine"
+        android:maxLines="4"
+        android:padding="12dp"
+        tools:ignore="RtlHardcoded" />
+
+    <!-- ListView - fills remaining space above the EditText/Button row -->
+    <ListView
+        android:id="@+id/chatListView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_above="@id/messageEditText"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="8dp"
+        android:padding="8dp"
+        tools:ignore="RtlHardcoded" />
+
+</RelativeLayout>

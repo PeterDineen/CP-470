@@ -17,4 +17,7 @@
     <string name="off_switch">L\'interrupteur est éteint</string>
     <string name="OK_message">Ok</string>
     <string name="Cancel_message">Annuler</string>
+    <string name="chat">commencer à discuter</string>
+    <string name="sendButton">Envoyer</string>
+
 </resources>

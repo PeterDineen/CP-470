@@ -13,7 +13,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
-
+    private static final String ACTIVITY_NAME = "MainActivity";
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -27,6 +27,8 @@ public class MainActivity extends AppCompatActivity {
 
         Button loginButton = findViewById(R.id.loginButton);
         Button listButton = findViewById(R.id.ListItemsButton);
+        Button chatButton = findViewById(R.id.chatButton);
+
         loginButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -42,42 +44,52 @@ public class MainActivity extends AppCompatActivity {
             }
 
         });
+        chatButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Log.i(ACTIVITY_NAME, "User clicked Start Chat");
+                Intent intent = new Intent(MainActivity.this, ChatWindow.class);
+                startActivity(intent);
+            }
+
+        });
+
     }
     @Override
     protected void onStart(){
         MainActivity.super.onStart();
-        Log.i("MainActivity", "onStart() called");
+        Log.i(ACTIVITY_NAME, "onStart() called");
     }
     @Override
     protected void onResume(){
         MainActivity.super.onResume();
-        Log.i("MainActivity", "onResume() called");
+        Log.i(ACTIVITY_NAME, "onResume() called");
     }
     @Override
     protected void onPause(){
         MainActivity.super.onPause();
-        Log.i("MainActivity","onPause() called");
+        Log.i(ACTIVITY_NAME,"onPause() called");
     }
     @Override
     protected void onStop() {
         MainActivity.super.onStop();
-        Log.i("MainActivity","onStop() called");
+        Log.i(ACTIVITY_NAME,"onStop() called");
 
     }
     @Override
     protected void onDestroy(){
         MainActivity.super.onDestroy();
-        Log.i("MainActivity","onDestroy() called");
+        Log.i(ACTIVITY_NAME,"onDestroy() called");
 
     }
     @Override
     protected void onSaveInstanceState(Bundle outState){
         MainActivity.super.onSaveInstanceState(outState);
-        Log.i("MainActivity","onSaveInstanceState() called");
+        Log.i(ACTIVITY_NAME,"onSaveInstanceState() called");
     }
     @Override
     protected void onRestoreInstanceState(Bundle saveInstanceState){
         MainActivity.super.onRestoreInstanceState(saveInstanceState);
-        Log.i("MainActivity","onRestoreInstanceState() called");
+        Log.i(ACTIVITY_NAME,"onRestoreInstanceState() called");
     }
 }
