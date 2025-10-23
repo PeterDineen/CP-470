@@ -69,6 +69,7 @@
         android:layout_weight="1"
         android:layout_marginEnd="8dp"
         android:text="@string/Login"
+        style="@style/CustomButtonStyle"
         />
 
     <Button
@@ -77,7 +78,8 @@
         android:layout_height="wrap_content"
         android:layout_weight="1"
         android:layout_marginEnd="8dp"
-        android:text="Home Button" />
+        android:text="Home Button"
+        style="@style/CustomButtonStyle"/>
 
     </LinearLayout>
 

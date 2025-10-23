@@ -16,6 +16,7 @@
         android:text="@string/sendButton"
         android:paddingLeft="16dp"
         android:paddingRight="16dp"
+        style="@style/CustomButtonStyle"
         tools:ignore="RtlHardcoded" />
 
     <!-- EditText - bottom left, to the left of Send button -->

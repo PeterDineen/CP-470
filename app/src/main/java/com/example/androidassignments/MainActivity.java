@@ -28,6 +28,7 @@ public class MainActivity extends AppCompatActivity {
         Button loginButton = findViewById(R.id.loginButton);
         Button listButton = findViewById(R.id.ListItemsButton);
         Button chatButton = findViewById(R.id.chatButton);
+        Button testToolbarButton = findViewById(R.id.testToolbarButton);
 
         loginButton.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -53,6 +54,14 @@ public class MainActivity extends AppCompatActivity {
             }
 
         });
+        testToolbarButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(MainActivity.this, TestToolbar.class);
+                startActivity(intent);
+            }
+        });
+
 
     }
     @Override

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_choice1"
+        android:title="Choice 1"
+        android:icon="@drawable/img"
+        android:orderInCategory="1"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_choice2"
+        android:title="Choice 2"
+        android:icon="@drawable/img_1"
+        android:orderInCategory="2"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_choice3"
+        android:title="Choice 3"
+        android:icon="@drawable/img_2"
+        android:orderInCategory="3"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_about"
+        android:title="About"
+        android:orderInCategory="4"
+        app:showAsAction="never" />
+</menu>
