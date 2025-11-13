@@ -29,6 +29,7 @@ public class MainActivity extends AppCompatActivity {
         Button listButton = findViewById(R.id.ListItemsButton);
         Button chatButton = findViewById(R.id.chatButton);
         Button testToolbarButton = findViewById(R.id.testToolbarButton);
+        Button wf_button = findViewById(R.id.wf_button);
 
         loginButton.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -58,6 +59,13 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 Intent intent = new Intent(MainActivity.this, TestToolbar.class);
+                startActivity(intent);
+            }
+        });
+        wf_button.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(MainActivity.this, WeatherForecast.class);
                 startActivity(intent);
             }
         });
