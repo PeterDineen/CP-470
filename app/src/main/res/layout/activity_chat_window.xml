@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
@@ -6,7 +7,6 @@
     android:layout_height="match_parent"
     tools:context=".ChatWindow">
 
-    <!-- IMPORTANT: Define Send Button FIRST so ListView can reference it with layout_above -->
     <Button
         android:id="@+id/sendButton"
         android:layout_width="wrap_content"
@@ -19,7 +19,6 @@
         style="@style/CustomButtonStyle"
         tools:ignore="RtlHardcoded" />
 
-    <!-- EditText - bottom left, to the left of Send button -->
     <EditText
         android:id="@+id/messageEditText"
         android:layout_width="0dp"
@@ -32,7 +31,6 @@
         android:padding="12dp"
         tools:ignore="RtlHardcoded" />
 
-    <!-- ListView - fills remaining space above the EditText/Button row -->
     <ListView
         android:id="@+id/chatListView"
         android:layout_width="match_parent"

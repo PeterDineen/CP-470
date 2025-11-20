@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+
+    <TextView
+        android:id="@+id/detailsMessageText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Message Here"
+        android:textSize="18sp"
+        android:paddingBottom="8dp"
+        />
+    <TextView
+        android:id="@+id/detailsMessageId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ID= "
+        android:textSize="16sp"
+        />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/deleteButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:text="Delete this message" />
+</LinearLayout>

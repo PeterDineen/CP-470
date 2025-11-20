@@ -64,4 +64,5 @@
     <string name="dialog_yes">Yes</string>
     <string name="dialog_no">No</string>
     <string name="dialog_message_title">Enter New Message</string>
+    <string name="title_activity_message_details">MessageDetails</string>
 </resources>
